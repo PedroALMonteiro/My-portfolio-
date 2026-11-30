@@ -3,28 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Projetos de Pedro Monteiro: ReciMap, Cofre Seguro e um jogo narrativo no-code.">
-  <title>Projetos | Pedro Monteiro</title>
+  <meta name="description" content="Projetos de Pedro Monteiro: ReciMap, Cofre Seguro e um jogo narrativo no-code." data-i18n-content="pro.desc">
+  <title data-i18n="pro.title">Projetos | Pedro Monteiro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <a class="pular" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
   <header class="cabecalho">
     <div class="container">
       <a class="marca" href="index.html">Pedro Monteiro</a>
-      <nav aria-label="Principal">
+      <nav aria-label="Principal" data-i18n-aria-label="nav.label">
         <ul class="menu">
-          <li><a href="index.html">Início</a></li>
-          <li><a href="sobre.html">Sobre</a></li>
-          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
-          <li><a href="estudos.html">Estudos</a></li>
+          <li><a href="index.html" data-i18n="nav.inicio">Início</a></li>
+          <li><a href="sobre.html" data-i18n="nav.sobre">Sobre</a></li>
+          <li><a href="projetos.html" aria-current="page" data-i18n="nav.projetos">Projetos</a></li>
+          <li><a href="estudos.html" data-i18n="nav.estudos">Estudos</a></li>
         </ul>
       </nav>
+      <div class="idiomas" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label" hidden>
+        <button class="idioma" type="button" data-idioma="pt" lang="pt" title="Português" aria-pressed="true">PT</button>
+        <button class="idioma" type="button" data-idioma="en" lang="en" title="English" aria-pressed="false">EN</button>
+        <button class="idioma" type="button" data-idioma="zh" lang="zh" title="中文" aria-pressed="false">中文</button>
+      </div>
     </div>
   </header>
 
@@ -32,72 +38,71 @@
     <div class="container">
 
       <section class="secao">
-        <h1>Projetos</h1>
-        <p class="lead">Trabalhos do meu primeiro período. Dois deles ainda estão em desenvolvimento.</p>
+        <h1 data-i18n="pro.h1">Projetos</h1>
+        <p class="lead" data-i18n="pro.lead">Trabalhos do meu primeiro período. Dois deles ainda estão em desenvolvimento.</p>
       </section>
 
       <article class="projeto" id="recimap">
         <header>
-          <p class="selo selo--andamento">Projeto 1 · Missão em andamento</p>
+          <p class="selo selo--andamento" data-i18n="pro.rm.selo">Projeto 1 · Missão em andamento</p>
           <h2>ReciMap</h2>
         </header>
-        <p>Um mapa tátil com audiodescrição, pensado para turistas com deficiência visual. Ele mostra três prédios do Marco Zero, no Recife, entre eles a Caixa Cultural, e conta a história e a arquitetura de cada um para que o visitante tenha uma boa experiência na cidade.</p>
-        <h3>Como o mapa funciona</h3>
+        <p data-i18n="pro.rm.p1">Um mapa tátil com audiodescrição, pensado para turistas com deficiência visual. Ele mostra três prédios do Marco Zero, no Recife, entre eles a Caixa Cultural, e conta a história e a arquitetura de cada um para que o visitante tenha uma boa experiência na cidade.</p>
+        <h3 data-i18n="pro.rm.h3">Como o mapa funciona</h3>
         <ul class="lista-recursos">
-          <li>Relevo inspirado em mapas tridimensionais que já existem.</li>
-          <li>Braille como apoio, para quem lê.</li>
-          <li>Botões que a pessoa aperta para ouvir o áudio com a história e a descrição dos prédios.</li>
-          <li>Uso intuitivo, para o visitante explorar sem precisar de instruções.</li>
+          <li data-i18n="pro.rm.l1">Relevo inspirado em mapas tridimensionais que já existem.</li>
+          <li data-i18n="pro.rm.l2">Braille como apoio, para quem lê.</li>
+          <li data-i18n="pro.rm.l3">Botões que a pessoa aperta para ouvir o áudio com a história e a descrição dos prédios.</li>
+          <li data-i18n="pro.rm.l4">Uso intuitivo, para o visitante explorar sem precisar de instruções.</li>
         </ul>
-        <p>Como o uso do Braille vem diminuindo com as tecnologias de áudio, a audiodescrição também alcança quem não lê Braille. O protótipo usa Arduino.</p>
-      
+        <p data-i18n="pro.rm.p2">Como o uso do Braille vem diminuindo com as tecnologias de áudio, a audiodescrição também alcança quem não lê Braille. O protótipo usa Arduino.</p>
         <ul class="tags">
           <li>Arduino</li>
-          <li>Braille</li>
-          <li>Audiodescrição</li>
-          <li>Trabalho em grupo</li>
+          <li data-i18n="tag.braille">Braille</li>
+          <li data-i18n="tag.audio">Audiodescrição</li>
+          <li data-i18n="tag.grupo">Trabalho em grupo</li>
         </ul>
-        <p><a class="botao botao--vazado" href="https://sites.google.com/cesar.school/grupo-5-2026-2/home" target="_blank" rel="noopener noreferrer">Ver site do projeto</a></p>
+        <p><a class="botao botao--vazado" href="https://sites.google.com/cesar.school/grupo-5-2026-2/home" target="_blank" rel="noopener noreferrer" data-i18n="pro.rm.btn">Ver site do projeto</a></p>
       </article>
 
       <article class="projeto" id="cofre-seguro">
         <header>
-          <p class="selo selo--andamento">Interface em desenvolvimento</p>
+          <p class="selo selo--andamento" data-i18n="pro.cs.selo">Interface em desenvolvimento</p>
           <h2>Cofre Seguro</h2>
         </header>
-        <p>Um gerenciador de credenciais feito em grupo, em Python. Nasceu no terminal e agora ganha uma interface com a biblioteca Flet. O foco foi o público jovem, que costuma usar a mesma senha em vários serviços, o que expõe todas as contas se uma delas vazar.</p>
-        <h3>O que ele faz</h3>
+        <p data-i18n="pro.cs.p1">Um gerenciador de credenciais feito em grupo, em Python. Nasceu no terminal e agora ganha uma interface com a biblioteca Flet. O foco foi o público jovem, que costuma usar a mesma senha em vários serviços, o que expõe todas as contas se uma delas vazar.</p>
+        <h3 data-i18n="pro.cs.h3">O que ele faz</h3>
         <ul class="lista-recursos">
-          <li>Cadastro de usuário e armazenamento de credenciais por categoria: banco, redes sociais, estudos, outros e categorias criadas pelo próprio usuário.</li>
-          <li>Requisitos de força de senha. Cada categoria tem uma força mínima definida, mostrada ao usuário.</li>
-          <li>Um assistente de IA (Groq) que gera senhas fortes e responde a dúvidas sem expor dados confidenciais. O usuário também pode criar a própria senha.</li>
-          <li>Registro de ações, com o que foi feito, o dia e o horário.</li>
-          <li>Resumo de segurança com a quantidade de senhas fracas, comuns e repetidas.</li>
-          <li>Para ver a senha de um serviço, o usuário confirma a senha da própria conta, criada no cadastro inicial.</li>
-          <li>Leitura, atualização (serviço, usuário, senha) e exclusão de credenciais.</li>
+          <li data-i18n="pro.cs.l1">Cadastro de usuário e armazenamento de credenciais por categoria: banco, redes sociais, estudos, outros e categorias criadas pelo próprio usuário.</li>
+          <li data-i18n="pro.cs.l2">Requisitos de força de senha. Cada categoria tem uma força mínima definida, mostrada ao usuário.</li>
+          <li data-i18n="pro.cs.l3">Um assistente de IA (Groq) que gera senhas fortes e responde a dúvidas sem expor dados confidenciais. O usuário também pode criar a própria senha.</li>
+          <li data-i18n="pro.cs.l4">Registro de ações, com o que foi feito, o dia e o horário.</li>
+          <li data-i18n="pro.cs.l5">Resumo de segurança com a quantidade de senhas fracas, comuns e repetidas.</li>
+          <li data-i18n="pro.cs.l6">Para ver a senha de um serviço, o usuário confirma a senha da própria conta, criada no cadastro inicial.</li>
+          <li data-i18n="pro.cs.l7">Leitura, atualização (serviço, usuário, senha) e exclusão de credenciais.</li>
         </ul>
-        <p>No Cofre Seguro, fiquei no back-end, a parte que mais gostei de desenvolver. Além das regras do projeto, como a força mínima de cada categoria, a análise de senhas fracas, comuns e repetidas e a confirmação da senha da conta antes de mostrar uma credencial, implementamos a criptografia das senhas armazenadas do zero, sem bibliotecas, usando operações com bits. Foi um exercício que me ajudou a entender como uma cifra funciona por dentro.</p>
+        <p data-i18n="pro.cs.p2">No Cofre Seguro, fiquei no back-end, a parte que mais gostei de desenvolver. Além das regras do projeto, como a força mínima de cada categoria, a análise de senhas fracas, comuns e repetidas e a confirmação da senha da conta antes de mostrar uma credencial, implementamos a criptografia das senhas armazenadas do zero, sem bibliotecas, usando operações com bits. Foi um exercício que me ajudou a entender como uma cifra funciona por dentro.</p>
         <ul class="tags">
           <li>Python</li>
           <li>Flet</li>
-          <li>Groq (IA)</li>
-          <li>Trabalho em grupo</li>
-          <li>Criptografia</li>
+          <li data-i18n="tag.groq">Groq (IA)</li>
+          <li data-i18n="tag.grupo">Trabalho em grupo</li>
+          <li data-i18n="tag.cripto">Criptografia</li>
         </ul>
-        <p><a class="botao botao--vazado" href="https://github.com/PedroALMonteiro/Projeto-CofreSeguro-Gerenciador-de-Credenciais" target="_blank" rel="noopener noreferrer">Ver código</a></p>
+        <p><a class="botao botao--vazado" href="https://github.com/PedroALMonteiro/Projeto-CofreSeguro-Gerenciador-de-Credenciais" target="_blank" rel="noopener noreferrer" data-i18n="pro.cs.btn">Ver código</a></p>
       </article>
 
       <article class="projeto" id="jogo-narrativo">
         <header>
-          <p class="selo selo--ok">Missão cumprida · No-code · Em dupla</p>
-          <h2>Jogo narrativo no-code</h2>
+          <p class="selo selo--ok" data-i18n="pro.jg.selo">Missão cumprida · No-code · Em dupla</p>
+          <h2 data-i18n="pro.jg.t">Jogo narrativo no-code</h2>
         </header>
-        <p>Um jogo curto, feito em dupla sem escrever código, com uma história pensada com cuidado. A protagonista é uma gata que já morreu, mas não sabe disso: ela acredita estar perdida e tenta entender onde está.</p>
-        <p>No caminho, encontra personagens marcantes que a ajudam, mas que também não entendem tudo sobre ela, como o fato de ter um dono. Eles estranham a ideia e acham os humanos perigosos. O jogo é breve de propósito, mas a história foi planejada desde o início.</p>
+        <p data-i18n="pro.jg.p1">Um jogo curto, feito em dupla sem escrever código, com uma história pensada com cuidado. A protagonista é uma gata que já morreu, mas não sabe disso: ela acredita estar perdida e tenta entender onde está.</p>
+        <p data-i18n="pro.jg.p2">No caminho, encontra personagens marcantes que a ajudam, mas que também não entendem tudo sobre ela, como o fato de ter um dono. Eles estranham a ideia e acham os humanos perigosos. O jogo é breve de propósito, mas a história foi planejada desde o início.</p>
         <ul class="tags">
           <li>No-code</li>
-          <li>Narrativa</li>
-          <li>Trabalho em dupla</li>
+          <li data-i18n="tag.narrativa">Narrativa</li>
+          <li data-i18n="tag.dupla">Trabalho em dupla</li>
         </ul>
       </article>
 
