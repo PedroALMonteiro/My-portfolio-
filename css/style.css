@@ -7,11 +7,13 @@
   --texto-suave: #9aa79d;
   --titulo: #f2f4ef;
   --link: #8fd3a0;
-  --verde: #54b36b;        
-  --verde-escuro: #1f4d2c; 
+  --verde: #54b36b;
+  --verde-escuro: #1f4d2c;
+  --ambar: #e0a43a; /* estava faltando: é usada no selo "em andamento" e no contorno de foco */
   --raio: 10px;
-  --fonte-titulo: "Bowlby One", Impact, "Arial Black", sans-serif;
-  --fonte-texto: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  /* As fontes chinesas no fim das listas garantem que os caracteres 中文 usem uma fonte sem serifa */
+  --fonte-titulo: "Bowlby One", Impact, "Arial Black", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+  --fonte-texto: system-ui, -apple-system, "Segoe UI", Roboto, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
 }
 
 *,
@@ -178,6 +180,51 @@ a:hover {
 .menu a[aria-current="page"] {
   color: var(--titulo);
   border-color: var(--verde);
+}
+
+/* ---------- Seletor de idioma (PT | EN | 中文) ---------- */
+
+.idiomas {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.idioma {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.idioma:hover {
+  border-color: var(--verde);
+}
+
+.idioma[aria-pressed="true"] {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: var(--fundo);
+}
+
+/* ---------- Ajustes para o chinês ---------- */
+
+/* Bowlby One não tem caracteres chineses. Nas fontes chinesas o negrito é real,
+   e font-synthesis: none impede de "engrossar" artificialmente o nome em Bowlby One. */
+:lang(zh) h1,
+:lang(zh) h2 {
+  font-weight: 700;
+  font-synthesis: none;
+}
+
+:lang(zh) .lead {
+  max-width: 40em; /* 60ch é largo demais para caracteres chineses */
 }
 
 /* ---------- Seções ---------- */
