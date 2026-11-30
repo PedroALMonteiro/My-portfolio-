@@ -3,28 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Estudos de Pedro Monteiro no primeiro período: linguagens e tecnologias, certificados e palestras.">
-  <title>Estudos | Pedro Monteiro</title>
+  <meta name="description" content="Estudos de Pedro Monteiro no primeiro período: linguagens e tecnologias, certificados e palestras." data-i18n-content="est.desc">
+  <title data-i18n="est.title">Estudos | Pedro Monteiro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <a class="pular" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
   <header class="cabecalho">
     <div class="container">
       <a class="marca" href="index.html">Pedro Monteiro</a>
-      <nav aria-label="Principal">
+      <nav aria-label="Principal" data-i18n-aria-label="nav.label">
         <ul class="menu">
-          <li><a href="index.html">Início</a></li>
-          <li><a href="sobre.html">Sobre</a></li>
-          <li><a href="projetos.html">Projetos</a></li>
-          <li><a href="estudos.html" aria-current="page">Estudos</a></li>
+          <li><a href="index.html" data-i18n="nav.inicio">Início</a></li>
+          <li><a href="sobre.html" data-i18n="nav.sobre">Sobre</a></li>
+          <li><a href="projetos.html" data-i18n="nav.projetos">Projetos</a></li>
+          <li><a href="estudos.html" aria-current="page" data-i18n="nav.estudos">Estudos</a></li>
         </ul>
       </nav>
+      <div class="idiomas" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label" hidden>
+        <button class="idioma" type="button" data-idioma="pt" lang="pt" title="Português" aria-pressed="true">PT</button>
+        <button class="idioma" type="button" data-idioma="en" lang="en" title="English" aria-pressed="false">EN</button>
+        <button class="idioma" type="button" data-idioma="zh" lang="zh" title="中文" aria-pressed="false">中文</button>
+      </div>
     </div>
   </header>
 
@@ -32,58 +38,58 @@
     <div class="container">
 
       <section class="secao">
-        <h1>Estudos</h1>
-        <p class="lead">O que aprendi e vivi no primeiro período: as linguagens que usei, os certificados que conquistei e as palestras de que participei.</p>
+        <h1 data-i18n="est.h1">Estudos</h1>
+        <p class="lead" data-i18n="est.lead">O que aprendi e vivi no primeiro período: as linguagens que usei, os certificados que conquistei e as palestras de que participei.</p>
       </section>
 
       <section class="bloco" aria-labelledby="titulo-tecnologias">
-        <h2 id="titulo-tecnologias">Linguagens e tecnologias</h2>
+        <h2 id="titulo-tecnologias" data-i18n="est.tec.t">Linguagens e tecnologias</h2>
         <ul class="tecnologias">
           <li class="tech">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="48" height="48" loading="lazy">
             <h3>Python</h3>
-            <p>Base do Cofre Seguro, do terminal à interface.</p>
+            <p data-i18n="est.tec.py">Base do Cofre Seguro, do terminal à interface.</p>
           </li>
           <li class="tech">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="48" height="48" loading="lazy">
             <h3>JavaScript</h3>
-            <p>Curso na Cisco e as interações deste portfólio.</p>
+            <p data-i18n="est.tec.js">Curso na Cisco e as interações deste portfólio.</p>
           </li>
           <li class="tech">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="48" height="48" loading="lazy">
             <h3>HTML</h3>
-            <p>A estrutura de todas as páginas deste site.</p>
+            <p data-i18n="est.tec.html">A estrutura de todas as páginas deste site.</p>
           </li>
           <li class="tech">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="48" height="48" loading="lazy">
             <h3>CSS</h3>
-            <p>Layout com Flexbox e Grid, cores e tipografia.</p>
+            <p data-i18n="est.tec.css">Layout com Flexbox e Grid, cores e tipografia.</p>
           </li>
           <li class="tech">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/markdown/markdown-original.svg" alt="" width="48" height="48" loading="lazy">
             <h3>Markdown</h3>
-            <p>Usado no README e na documentação dos projetos.</p>
+            <p data-i18n="est.tec.md">Usado no README e na documentação dos projetos.</p>
           </li>
           <li class="tech">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" alt="" width="48" height="48" loading="lazy">
-            <h3>C no Arduino</h3>
-            <p>Um primeiro contato com programação de hardware.</p>
+            <h3 data-i18n="est.tec.c.t">C no Arduino</h3>
+            <p data-i18n="est.tec.c.p">Um primeiro contato com programação de hardware.</p>
           </li>
         </ul>
       </section>
 
       <section class="bloco" aria-labelledby="titulo-certificados">
-        <h2 id="titulo-certificados">Certificados</h2>
+        <h2 id="titulo-certificados" data-i18n="est.cert.t">Certificados</h2>
         <div class="grade">
           <article class="cartao">
-            <p class="selo selo--ok">Missão cumprida</p>
+            <p class="selo selo--ok" data-i18n="selo.ok">Missão cumprida</p>
             <h3>JavaScript Essentials 1</h3>
-            <p>Curso concluído na Cisco, com certificado.</p>
+            <p data-i18n="est.cert.p1">Curso concluído na Cisco, com certificado.</p>
           </article>
           <article class="cartao">
-            <p class="selo selo--ok">Missão cumprida</p>
-            <h3>Gestão Ágil de Projetos com Scrum e Kanban</h3>
-            <p>Curso concluído, com certificado.</p>
+            <p class="selo selo--ok" data-i18n="selo.ok">Missão cumprida</p>
+            <h3 data-i18n="curso.scrum">Gestão Ágil de Projetos com Scrum e Kanban</h3>
+            <p data-i18n="est.cert.p2">Curso concluído, com certificado.</p>
           </article>
         </div>
       </section>
